@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Css selectors</title>
+        <style>
+            h1{
+                color: rgb(217, 6, 6);
+                font-style: italic;
+                background-color: rgb(223, 223, 13);
+            }
+            h2{
+                color: rgb(0, 0, 255);
+                font-style: oblique;
+                background-color: rgb(204, 186, 186);
+            }
+            #para1 {
+                font-size: 25px;
+                background-color: rgb(255, 123, 255)
+
+            }
+            #para2 {
+                font-family:Georgia, 'Times New Roman', Times, serif;
+                font-style: italic;
+                color: rgb(82, 82, 255);
+            }
+            #title1{
+                color: #65f365
+            }
+            .yellowbg{
+                background-color: yellow;
+            }
+            .lightbluebg{
+                background-color: rgb(81, 81, 247);
+            }
+            .fsize20{
+                font-size:20px;
+                text-align: center;
+            }
+            .redcolor{
+                border: 1px solid;
+            }
+            h5,h6{
+                background-color: rgb(255, 80, 255);
+                font-weight: bold;
+            }
+            div p{
+                color: rgb(72, 240, 72);
+                font-size: 25px;
+            }
+            ul > li{
+                background-color: rgb(255, 255, 87);
+            }
+
+        </style>
+    </head>
+    <body>
+        <h1>css selectors</h1>
+        <h2>css selectors help you select (pick) the html elements you want to style </h2>
+
+        <p id="para1">This paragraph uses an ID selector.</p>
+        <p id="para2" class="fsize20">This paragraph uses an ID selector.</p>
+        <h4 id="title1">This heading uses an ID selector.</h4>
+
+        <p class="yellowbg fsize20 redcolor">This paragraph uses a class selector</p>
+        <h3 class="yellowbg">This heading uses a class selector.</h3>
+        <span class="lightbluebg">This span uses a class selector.</span>
+        <div class="yellowbg">This division uses a class selector.</div>
+
+        <h5>Grouping selector</h5>
+        <h6>Apply the same style to multiple elements.</h6>
+
+       <div>
+        <h4>Descendant and child selectors.</h4>
+        <p>Selects elements inside another element.</p>
+        <p>This is another paragraph inside a div</p>
+        <p>This is another paragraph inside a div</p>
+        
+       
+       
+       <ul>
+        <li>Item 1</li>
+        <li>
+            <span>Inner item</span>
+        </li>
+       </ul>
+       </div>
+
+       <h3>Adjacent sibling example</h3>
+       <p>This paragraph is immediately after h3 (adjacent sibling)</p>
+       <p>This paragraph is another sibling (general sibling).</p>
+
+       <h3>Attribute selector Example</h3>
+       <a href="https://www.w3schools.com/" target="_blank">w3 schools</a>
+
+       <h3>Pseudo-classes Example</h3>
+       <ul>
+        <li>First item (bold)</li>
+        <li>Middle item</li>
+        <li>Last item (italic)</li>
+        
+       </ul>
+
+       <br><hr>
+       
+       <a href="https://www.w3schools.com/" target="_blank">MGT</a><br>
+       <a href="https://www.w3schools.com/" target="_blank">EAS</a><br>
+       <a href="https://www.w3schools.com/" target="_blank">TEC</a><br>
+       <a href="https://www.w3schools.com/" target="_blank">FAS</a><br>
+
+       <h3>Pseudo-elements </h3>
+       <p>This paragraph demonstrates ::before and ::after pseudo-elements.</p>
+
+    </body>
+</html>
